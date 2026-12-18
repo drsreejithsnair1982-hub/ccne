@@ -1,0 +1,12 @@
+model,avg_rank
+MLP-SMOTE-tuned,2.375
+LR-bal,3.75
+MLP-SMOTE,5.0
+SVM-bal,5.25
+CCNE,5.625
+NE-noCoevo,6.0
+CCNE-noFilter,6.375
+MLP,6.5
+RF-bal,6.625
+CCNE-noHoF,7.875
+CENNT-Castellani,10.625
